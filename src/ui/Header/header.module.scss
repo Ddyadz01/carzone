@@ -1,0 +1,41 @@
+.header {
+  background-color: var(--background-color);
+  padding: var(--padding-medium);
+  font-family: 'Prompt', sans-serif;
+
+  .content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    .logo {
+      color: var(--primary-color);
+      font-weight: bold;
+      font-size: 24px;
+    }
+    .routes {
+      ul {
+        display: flex;
+        gap: var(--margin-medium);
+        li {
+          a {
+            color: var(--text-black);
+          }
+        }
+      }
+    }
+    .user {
+      display: flex;
+      gap: 18px;
+      &_heart,
+      &_account {
+        cursor: pointer;
+        display: flex;
+        align-items: center;
+        gap: 1px;
+        svg {
+          width: 22px;
+        }
+      }
+    }
+  }
+}
